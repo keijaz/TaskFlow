@@ -1,4 +1,4 @@
-# 📝 MERN Todo App
+# 📝 TaskFlow
 
 A full-stack task management application built with the **MERN stack** (MongoDB, Express, React, Node.js) and **Vite**. It features user authentication, task management, and a clean gradient UI.
 
@@ -51,5 +51,5 @@ Follow these steps to run the project locally.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/todoappfinal.git
-cd todoappfinal
+git clone https://github.com/keijaz/TaskFlow.git
+cd TaskFlow
