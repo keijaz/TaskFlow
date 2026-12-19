@@ -39,7 +39,7 @@ A full-stack task management application built with the **MERN stack** (MongoDB,
 
 [![Watch the Demo Video](./screenshots/homepage.png)](https://youtu.be/u1oVucnYpKU)
 
-> **Direct Link:** [Watch on YouTube](https://youtu.be/u1oVucnYpKU)
+> **Direct Link:** [Watch on YouTube](https://youtu.be/QjGtQZ_hGz8)
 
 ## 🚀 Getting Started
 
